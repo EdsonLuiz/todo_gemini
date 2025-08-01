@@ -3,9 +3,9 @@
 Este arquivo rastreia o progresso do desenvolvimento do aplicativo To-Do.
 
 ## Fase 1: Configuração Inicial do Projeto
-- [ ] **Inicializar o repositório Git:** Criar o repositório local.
-- [ ] **Estrutura de arquivos:** Criar a estrutura básica de pastas e arquivos (`index.html`, `src/app.js`, `src/styles.css`, `Dockerfile`, `README.md`).
-- [ ] **Configurar Tailwind CSS:** Inicializar o `npm`, instalar o Tailwind CSS e configurar o arquivo `tailwind.config.js`.
+- [x] **Inicializar o repositório Git:** Criar o repositório local.
+- [x] **Estrutura de arquivos:** Criar a estrutura básica de pastas e arquivos (`index.html`, `src/app.js`, `src/styles.css`, `Dockerfile`, `README.md`).
+- [x] **Configurar Tailwind CSS:** Inicializar o `npm`, instalar o Tailwind CSS e configurar o arquivo `tailwind.config.js`.
 
 ## Fase 2: Interface do Usuário (UI) e Experiência do Usuário (UX)
 - [ ] **Design da UI (HTML):** Desenvolver a estrutura HTML estática da aplicação, focando em um design "mobile-first".

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do PWA</title>
+    <link rel="stylesheet" href="dist/styles.css">
+    <meta name="theme-color" content="#4F46E5">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100 font-sans antialiased">
+
+    <div class="container mx-auto p-4 sm:p-6 lg:p-8 max-w-4xl">
+
+        <header class="flex justify-between items-center mb-6">
+            <h1 class="text-3xl sm:text-4xl font-bold text-indigo-600 dark:text-indigo-400">Suas Tarefas</h1>
+        </header>
+
+        <main>
+            <!-- Formulário de Nova Tarefa -->
+            <form id="new-task-form" class="bg-white dark:bg-gray-800 p-4 rounded-lg shadow-md mb-6 flex items-center gap-4">
+                <input 
+                    type="text" 
+                    id="new-task-input"
+                    placeholder="Adicionar uma nova tarefa..." 
+                    class="flex-grow bg-transparent border-b-2 border-gray-300 dark:border-gray-600 focus:outline-none focus:border-indigo-500 transition-colors"
+                    required
+                >
+                <button 
+                    type="submit"
+                    class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2 px-4 rounded-lg shadow-lg hover:shadow-xl transition-all duration-200 ease-in-out"
+                    aria-label="Adicionar Tarefa"
+                >
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+                    </svg>
+                </button>
+            </form>
+
+            <!-- Lista de Tarefas -->
+            <div id="task-list" class="space-y-6">
+                <!-- Tarefas serão inseridas aqui pelo JavaScript -->
+            </div>
+        </main>
+
+    </div>
+
+    <script src="src/app.js"></script>
+</body>
+</html>
