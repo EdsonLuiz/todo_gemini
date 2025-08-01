@@ -13,11 +13,11 @@ Este arquivo rastreia o progresso do desenvolvimento do aplicativo To-Do.
 - [x] **Responsividade:** Adicionar as classes de utilitário do Tailwind para garantir a adaptação a telas maiores.
 
 ## Fase 3: Implementação da Lógica de Negócio (JavaScript)
-- [ ] **Manipulação de Dados:** Usar `localStorage` para persistir as tarefas.
-- [ ] **Adicionar Tarefa:** Implementar a função para adicionar uma nova tarefa.
-- [ ] **Marcar como Concluída:** Implementar a função para marcar/desmarcar uma tarefa.
-- [ ] **Remover Tarefa:** Implementar a função para remover uma tarefa.
-- [ ] **Agrupamento por Dia:** Garantir que a exibição das tarefas seja agrupada por data.
+- [x] **Manipulação de Dados:** Usar `localStorage` para persistir as tarefas.
+- [x] **Adicionar Tarefa:** Implementar a função para adicionar uma nova tarefa.
+- [x] **Marcar como Concluída:** Implementar a função para marcar/desmarcar uma tarefa.
+- [x] **Remover Tarefa:** Implementar a função para remover uma tarefa.
+- [x] **Agrupamento por Dia:** Garantir que a exibição das tarefas seja agrupada por data.
 
 ## Fase 4: Funcionalidades de Progressive Web App (PWA)
 - [ ] **Manifesto:** Criar o arquivo `manifest.json`.
