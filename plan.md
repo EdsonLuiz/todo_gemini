@@ -20,8 +20,8 @@ Este arquivo rastreia o progresso do desenvolvimento do aplicativo To-Do.
 - [x] **Agrupamento por Dia:** Garantir que a exibição das tarefas seja agrupada por data.
 
 ## Fase 4: Funcionalidades de Progressive Web App (PWA)
-- [ ] **Manifesto:** Criar o arquivo `manifest.json`.
-- [ ] **Service Worker:** Criar e registrar um Service Worker (`sw.js`) para funcionamento offline.
+- [x] **Manifesto:** Criar o arquivo `manifest.json`.
+- [x] **Service Worker:** Criar e registrar um Service Worker (`sw.js`) para funcionamento offline.
 
 ## Fase 5: Dockerização da Aplicação
 - [ ] **Escrever o Dockerfile:** Criar um `Dockerfile` multi-stage otimizado.
