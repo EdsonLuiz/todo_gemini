@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "build:css": "tailwindcss -i ./src/styles.css -o ./dist/styles.css --watch"
+    "build:css": "node ./node_modules/tailwindcss/dist/lib.js -i ./src/styles.css -o ./dist/styles.css"
   },
   "keywords": [],
   "author": "",

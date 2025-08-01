@@ -24,8 +24,8 @@ Este arquivo rastreia o progresso do desenvolvimento do aplicativo To-Do.
 - [x] **Service Worker:** Criar e registrar um Service Worker (`sw.js`) para funcionamento offline.
 
 ## Fase 5: Dockerização da Aplicação
-- [ ] **Escrever o Dockerfile:** Criar um `Dockerfile` multi-stage otimizado.
-- [ ] **Criar `.dockerignore`:** Adicionar um arquivo `.dockerignore` para otimizar o build da imagem.
+- [x] **Escrever o Dockerfile:** Criar um `Dockerfile` multi-stage otimizado.
+- [x] **Criar `.dockerignore`:** Adicionar um arquivo `.dockerignore` para otimizar o build da imagem.
 
 ## Fase 6: Documentação e Versionamento
 - [ ] **Atualizar README:** Detalhar o `README.md` com a descrição e instruções de uso.
