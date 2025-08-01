@@ -8,9 +8,9 @@ Este arquivo rastreia o progresso do desenvolvimento do aplicativo To-Do.
 - [x] **Configurar Tailwind CSS:** Inicializar o `npm`, instalar o Tailwind CSS e configurar o arquivo `tailwind.config.js`.
 
 ## Fase 2: Interface do Usuário (UI) e Experiência do Usuário (UX)
-- [ ] **Design da UI (HTML):** Desenvolver a estrutura HTML estática da aplicação, focando em um design "mobile-first".
-- [ ] **Componentes Visuais:** Criar os elementos da interface (campo de entrada, botões, lista de tarefas).
-- [ ] **Responsividade:** Adicionar as classes de utilitário do Tailwind para garantir a adaptação a telas maiores.
+- [x] **Design da UI (HTML):** Desenvolver a estrutura HTML estática da aplicação, focando em um design "mobile-first".
+- [x] **Componentes Visuais:** Criar os elementos da interface (campo de entrada, botões, lista de tarefas).
+- [x] **Responsividade:** Adicionar as classes de utilitário do Tailwind para garantir a adaptação a telas maiores.
 
 ## Fase 3: Implementação da Lógica de Negócio (JavaScript)
 - [ ] **Manipulação de Dados:** Usar `localStorage` para persistir as tarefas.
